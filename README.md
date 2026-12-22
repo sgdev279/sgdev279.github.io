@@ -1,5 +1,5 @@
-# Sayanta Ghosh portfolio
+# GIS portfolio
 
-My GIS portfolio: https://sgdev279.github.io/
+Source of my portfolio site: **https://sgdev279.github.io/**
 
-It is one file, `index.html`, with no build step. Edit it and push to `main`, and GitHub Pages updates the site.
+One HTML page with no build step. It includes a simplified isolation trace you can try: break a pipe and see which valves close and which customers lose supply. The map and network on the page are made up.
