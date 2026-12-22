@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sayanta Ghosh portfolio</title>
+<meta name="claude:search" content="Portfolio of Sayanta Ghosh, a GIS developer working on ArcGIS Utility Network, Python and AI tools for utilities. Opens with an animated four-layer map stack a visitor probes like a GIS identify tool, with a cursor that snaps to links. Includes a break-a-pipe isolation trace, three featured projects, 25 more filtered by type, experience, certifications, skills and contact details. Deep teal, shallow-water blue, sand and lowland green with magenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&family=Source+Serif+4:ital,wght@1,400&display=swap">
+<meta name="description" content="GIS developer for electric, gas and water utilities: ArcGIS Utility Network, Python and AI tools. Projects, experience and contact details.">
+<meta property="og:type" content="website"><meta property="og:title" content="Sayanta Ghosh, GIS developer">
+<meta property="og:description" content="ArcGIS Utility Network, Python and AI tools for electric, gas and water utilities.">
+<meta property="og:url" content="https://sgdev279.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 23C6 15 4 12 4 9a8 8 0 0 1 16 0c0 3-2 6-8 14z' fill='%23c40f6d'/%3E%3Ccircle cx='12' cy='9' r='3' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1719);--ink:light-dark(#10282d,#e8f0ee);--soft:light-dark(#4a5f64,#a5b9bb);--line:light-dark(#cfd9d9,#2a4145);--hot:light-dark(#c40f6d,#ff6db4);--deep:light-dark(#0a4650,#083840);--buff:light-dark(#f4e2a4,#37321c);--shoal:light-dark(#cfe7e6,#10333a);--sand:light-dark(#f5ebc8,#2c2a1a);--low:light-dark(#d5e5c6,#1c3024);--pipe:light-dark(#0a4650,#8fd0d4);--off:light-dark(#a3c4c4,#35565c);--c-web:light-dark(#1d7a83,#5fc0c8);--c-data:light-dark(#f0cf6b,#8a742c);--c-rs:light-dark(#6aa57c,#7fbf92)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.deep{background:var(--deep);color:#fff;--ink:#fff;--soft:#b9d3d4;--hot:#ff7dbd;--bg:#0a4650}
+.shoal{background:var(--shoal)}.sand{background:var(--sand);--line:light-dark(#d9cc9f,#4d4930)}.low{background:var(--low)}
+h1,h2,h3{margin:0;line-height:1.06;font-weight:750;font-stretch:112%;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,52px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:21px;line-height:1.2}
+p{margin:12px 0;max-width:64ch;text-wrap:pretty}a{color:inherit;text-decoration-color:var(--hot);text-decoration-thickness:2px;text-underline-offset:4px}a:hover{color:var(--hot)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:11px 0;font-weight:600;font-size:15px;text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,3vw,48px);align-items:center}
+.hero p{font-size:18px}.place{font:italic 18px "Source Serif 4",Georgia,serif;color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}.go a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font-weight:650;text-decoration:none;box-shadow:inset 0 0 0 2px #fff}.go a:first-child{background:#fff;color:#0a4650}.go a:hover{background:#ff7dbd;color:#10282d;box-shadow:none}
+.stack{display:grid;grid-template-columns:minmax(0,1fr) 205px}
+#layers{display:block;width:100%;height:auto;cursor:crosshair;touch-action:pan-y}
+.keys{position:relative;list-style:none;margin:0;padding:0}
+.keys li{position:absolute;left:12px;right:0;transform:translateY(-50%);line-height:1.3}
+.keys a{font-weight:650;display:block;padding:4px 0}.keys span{font:italic 16px/1.3 "Source Serif 4",Georgia,serif;color:var(--soft);font-variant-numeric:tabular-nums;display:block;min-height:42px}
+.note{font-size:14px;color:var(--soft);margin:8px 0 0}
+.neat{height:14px;border-block:2px solid var(--ink);background:repeating-linear-gradient(90deg,var(--ink) 0 5vw,var(--bg) 5vw 10vw)}
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,3fr);gap:16px clamp(24px,3.4vw,52px);padding:34px 0;border-top:2px solid var(--ink)}
+.job:first-of-type{margin-top:28px}.job h3{font-size:26px}
+.plate{display:block;width:100%;height:100%;min-height:220px;max-height:330px}
+.plate .w{fill:none;stroke:#10282d;stroke-width:7}.plate .n{fill:#fff;stroke:#10282d;stroke-width:4}
+.fig b{display:block;font-size:38px;line-height:1;font-weight:800;font-stretch:112%;color:var(--hot)}.fig span{display:block;margin:6px 0 18px;font-size:15px}
+.tech{color:var(--soft);font-size:14.5px}
+.try{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,64px);align-items:center}
+#net{display:block;width:100%;height:auto}
+#say{font-size:24px;line-height:1.25;font-weight:700;min-height:2.5em}
+button{font:650 15.5px Archivo,"Segoe UI",sans-serif;min-height:44px;padding:8px 16px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
+.pipe{stroke:var(--pipe);stroke-width:6}.off{stroke:var(--off)}.sec{stroke:var(--hot);stroke-width:9}
+.hit{stroke:transparent;stroke-width:26;cursor:pointer}.hit:hover{stroke:color-mix(in srgb,var(--hot) 30%,transparent)}
+.node{fill:var(--shoal);stroke:var(--ink);stroke-width:3.5}.home{fill:var(--ink)}.home.off{fill:var(--off);stroke:none}.shut{fill:var(--hot)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+.f{display:inline-flex;align-items:center;gap:9px;background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}.f:hover{box-shadow:inset 0 0 0 2px var(--ink)}.f[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--hot)}
+.sym{width:24px;height:24px;flex:none}
+#rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px)}
+.row{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:16px;padding:20px 0;border-top:1.5px solid var(--line)}
+.row[hidden]{display:none}.row h3{font-size:18.5px}.row p{margin:6px 0 0;font-size:15.5px}.yr{font-size:14.5px;font-weight:600;max-width:64px;text-align:right}
+.scale{margin-top:26px}.scale div{height:12px;border:2px solid var(--ink);background:repeating-linear-gradient(90deg,var(--ink) 0 16.667%,var(--bg) 16.667% 33.333%)}
+.scale p{display:grid;grid-template-columns:repeat(3,1fr);margin:6px 0 18px;max-width:none;font-weight:650;font-size:15px}
+.role{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:14px clamp(24px,5vw,72px);padding-bottom:34px}
+.role>ul{margin:0}.role p{margin:8px 0}.tl{grid-column:1/-1;height:10px;position:relative;background:linear-gradient(var(--line),var(--line)) center/100% 2px no-repeat}.tl i{position:absolute;inset-block:0;background:var(--hot)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin-top:26px}
+.three>div{border-top:2px solid var(--ink);padding-top:16px}
+ul{margin:12px 0;padding-left:18px}li{margin:6px 0}li::marker{color:var(--hot)}.three ul{list-style:square}.gap{margin-top:60px}
+@media(max-width:1000px){.job{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.fig{grid-column:2;display:flex;flex-wrap:wrap;gap:0 32px}.fig br{display:none}.plate{grid-row:1/3}.hero{grid-template-columns:minmax(0,1fr)}.hero>div:first-child{padding-top:20px}}
+@media(max-width:760px){.job,.try,#rows,.role,.three{grid-template-columns:minmax(0,1fr)}.fig{grid-column:1;display:block}.plate{grid-row:auto;height:200px;min-height:0}}
+@media(max-width:560px){.stack{grid-template-columns:minmax(0,1fr)}.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;margin-top:12px}.keys li{position:static;transform:none;margin:0}.neat{background-size:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+html{scroll-padding-top:50px}
+.top{position:sticky;top:0;z-index:5;padding:0 max(5vw,16px)}.top nav{max-width:1240px;margin:auto;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.top nav a{flex:none;padding:14px 0;position:relative;color:#fff}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:3px;background:var(--hot);transform:scaleX(0);transform-origin:0 50%;transition:transform .3s}.top nav a:hover::after,.top nav a[aria-current]::after{transform:scaleX(1)}
+.prog{position:absolute;inset:auto 0 0;height:4px;background:repeating-linear-gradient(90deg,#fff 0 5vw,var(--hot) 5vw 10vw);transform:scaleX(0);transform-origin:0 50%}
+header.band{padding-top:clamp(20px,3vw,40px)}
+.reach{line-height:1.8;font-weight:600}
+.map{position:relative}.map svg{display:block;width:100%;height:auto}#ground{position:absolute;inset:0;pointer-events:none}#layers{position:relative}
+.pic{overflow:hidden}.job .plate{height:100%}.plate{transition:transform .7s cubic-bezier(.2,.7,.2,1)}article:hover .plate{transform:scale(1.06)}
+.works{grid-column:1/-1;margin-top:16px}.wh{font-size:21px}.works>p{margin:4px 0 18px}.wg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,3vw,44px)}
+h4{margin:0;font-size:19px;line-height:1.2;font-weight:750;font-stretch:112%}.work{display:flex;flex-direction:column}.work .plate{height:190px;min-height:0}.work h4{margin-top:18px}.work p{margin:10px 0 0;font-size:15.5px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:auto;padding-top:18px}.nums b{display:block;font-size:32px;line-height:1;font-weight:800;font-stretch:112%;color:var(--hot)}.nums span{display:block;margin-top:6px;font-size:14.5px;line-height:1.4}
+.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin:28px 0 40px}.contact>div{border-top:2px solid #fff;padding-top:16px}.contact p{font-size:20px;font-weight:600;overflow-wrap:anywhere}.contact button{background:#fff;color:#0a4650}
+button,.go a{transition:background .25s,color .25s,box-shadow .25s,transform .25s}button:hover,.go a:hover{transform:translateY(-2px)}button:active,.go a:active{transform:none}
+a{transition:color .2s,text-underline-offset .2s}a:hover{text-underline-offset:6px}
+.row .sym{transition:transform .35s}.row:hover .sym{transform:translateY(-4px) scale(1.15)}.row h3{transition:color .25s}.row:hover h3{color:var(--hot)}
+.keys li a{transition:transform .25s,color .2s}.keys li:hover a{transform:translateX(5px)}
+#cur{position:fixed;left:0;top:0;z-index:9;pointer-events:none;opacity:0;transition:opacity .25s;--b:3px;--l:9px;--k:var(--hot);background:linear-gradient(var(--k) 0 0) 0 0/var(--l) var(--b),linear-gradient(var(--k) 0 0) 0 0/var(--b) var(--l),linear-gradient(var(--k) 0 0) 100% 0/var(--l) var(--b),linear-gradient(var(--k) 0 0) 100% 0/var(--b) var(--l),linear-gradient(var(--k) 0 0) 0 100%/var(--l) var(--b),linear-gradient(var(--k) 0 0) 0 100%/var(--b) var(--l),linear-gradient(var(--k) 0 0) 100% 100%/var(--l) var(--b),linear-gradient(var(--k) 0 0) 100% 100%/var(--b) var(--l);background-repeat:no-repeat}
+@media(max-width:1000px){.pic{grid-row:1/3}}
+@media(max-width:860px){.wg{grid-template-columns:minmax(0,1fr)}.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:28px;align-content:start}.work>*{grid-column:2}.work .pic{grid-column:1;grid-row:1/8}.work .plate{height:220px}.work h4{margin-top:0}}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}.pic{grid-row:auto}}
+@media(max-width:620px){.work{display:block}.work .plate{height:200px}.work h4{margin-top:16px}}
+.flow{display:none}:root[data-motion=on] .flow{display:inline}
+html{scroll-behavior:auto}:root[data-motion=on]{scroll-behavior:smooth}
+.top nav button{flex:none;margin-left:auto;background:none;color:#fff;min-height:44px;padding:0 0 0 12px;font-size:15px;white-space:nowrap}.top nav button:hover{color:var(--hot);transform:none}
+@keyframes flow{to{stroke-dashoffset:-28}}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes rise{from{transform:translateY(var(--from))}}
+@keyframes slide{from{transform:translateX(-28px)}}
+@keyframes spread{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.4)}}
+@keyframes dim{from{fill:var(--ink);stroke:var(--pipe)}}
+@keyframes grow{to{transform:none}}
+@keyframes up{from{transform:translateY(46px);opacity:.25}}
+@keyframes wipe{from{clip-path:inset(0 70% 0 0)}to{clip-path:inset(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes pan{to{background-position-x:20vw}}
+:root[data-motion=on] .flow{animation:flow 1.3s linear infinite}
+:root[data-motion=on] .pin{animation:bob 2.6s ease-in-out infinite}
+:root[data-motion=on] .lay{animation:rise 1.5s cubic-bezier(.2,.8,.2,1) backwards}
+:root[data-motion=on] .hero>div:first-child>*{animation:slide .8s cubic-bezier(.2,.8,.2,1) backwards}
+:root[data-motion=on] .hero>div:first-child>:nth-child(n+3){animation-delay:.1s}
+:root[data-motion=on] #net .sec{stroke-dasharray:1;animation:spread .55s ease-out}
+:root[data-motion=on] #net .shut{transform-box:fill-box;transform-origin:center;animation:pop .5s .35s backwards}
+:root[data-motion=on] #net .home.off,:root[data-motion=on] #net .pipe.off{animation:dim .7s}
+:root[data-motion=on]::view-transition-group(*){animation-duration:.45s}
+@supports(animation-timeline:view()){
+:root[data-motion=on] .prog{animation:grow linear both;animation-timeline:scroll(root)}
+:root[data-motion=on] .job,:root[data-motion=on] .row,:root[data-motion=on] .role,:root[data-motion=on] .work,:root[data-motion=on] .three>div,:root[data-motion=on] .try>*,:root[data-motion=on] .contact>div,:root[data-motion=on] h2{animation:up linear backwards;animation-timeline:view();animation-range:entry 0% entry 90%}
+:root[data-motion=on] .pic{animation:wipe linear backwards;animation-timeline:view();animation-range:entry 10% cover 38%}
+:root[data-motion=on] .tl i{transform-origin:0 50%;animation:growx linear backwards;animation-timeline:view();animation-range:entry 0% cover 35%}
+:root[data-motion=on] .scale>div{transform-origin:0 50%;animation:growx linear backwards;animation-timeline:view();animation-range:entry 0% cover 30%}
+:root[data-motion=on] .neat{animation:pan linear both;animation-timeline:view()}
+}
+</style></head><body><script>{let v;try{v=localStorage.getItem("motion")}catch{}document.documentElement.dataset.motion=v||(matchMedia("(prefers-reduced-motion:reduce)").matches?"off":"on")}</script><div id="cur" aria-hidden="true"></div>
+
+<div class="top deep"><nav aria-label="Sections"><a href="#featured">Featured</a><a href="#projects">More projects</a><a href="#experience">Experience</a><a href="#certs">Certifications</a><a href="#about">Skills and education</a><a href="#contact">Contact</a><button id="motion">Turn motion on</button></nav><div class="prog" aria-hidden="true"></div></div>
+<header class="band deep"><div class="in">
+<div class="hero"><div>
+<h1>Sayanta Ghosh</h1>
+<p>GIS developer for electric, gas and water utilities. I work on ArcGIS Utility Network data, the Python that checks it, and tools that let AI assistants query it.</p>
+<div class="go"><a href="#featured">See the projects</a><a href="https://www.linkedin.com/in/sayanta-ghosh-2a01381bb">LinkedIn</a><a href="https://github.com/sgdev279">GitHub</a></div>
+<p class="reach"><a href="mailto:sg.dev279@gmail.com">sg.dev279@gmail.com</a></p><p class="place">Bengaluru, India<br>12.97° N, 77.59° E</p>
+</div><div><div class="stack">
+<div class="map"><svg id="ground" viewBox="0 0 520 625" aria-hidden="true"></svg><svg id="layers" viewBox="0 0 520 625" tabindex="0" role="img" aria-label="Four stacked map layers of one made-up landscape: web map tiles, a utility network, land parcels and terrain. A vertical line marks the same spot on each. Arrow keys move it."></svg></div>
+<ol class="keys" aria-live="polite"><li style="top:17.6%"><a href="#projects" data-go="web">Web GIS</a><span></span></li><li style="top:38.1%"><a href="#projects" data-go="un">Utility Network</a><span></span></li><li style="top:59.2%"><a href="#projects" data-go="data">Data and automation</a><span></span></li><li style="top:83.2%"><a href="#projects" data-go="rs">Analysis and remote sensing</a><span></span></li></ol></div>
+<p class="note">Move across or tap the map to read every layer at one spot. The landscape is made up. Pick a layer name to see that work.</p>
+</div></div></div></header>
+<div class="neat" aria-hidden="true"></div>
+
+<main>
+<section class="band" id="featured"><div class="in">
+<h2>Featured projects</h2><p>Two open-source tools for the Utility Network, and my M.Sc. dissertation.</p>
+<article class="job"><div class="pic"><svg class="plate" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" style="background:#e9c46a" aria-hidden="true"><path d="M-10 170 90 120 190 150 310 60M90 120V-10M190 150 220 240" class="w"/><path d="M60 90h70v60H60zM170 118h52v52h-52z" fill="#c40f6d55" stroke="#c40f6d" stroke-width="3" stroke-dasharray="7 5"/><circle cx="90" cy="120" r="9" class="n"/><circle cx="190" cy="150" r="9" class="n"/><circle cx="262" cy="96" r="9" class="n"/></svg></div><div><h3>Utility Network skill for AI agents</h3>
+<p>General AI models get Utility Network questions wrong because the answer depends on version, deployment and API. I packaged that knowledge as an open-source Agent Skill: reference files, helper scripts that decode dirty areas and check trace requests, automated tests and release workflows.</p><p>Testing it exposed mistakes in my own reference files. I fixed them and published the list of defects with the results.</p><p><a href="https://github.com/sgdev279/esri-utility-network-skill">Code on GitHub</a> &nbsp; <a href="https://github.com/sgdev279/esri-utility-network-skill/blob/HEAD/docs/TESTING.md">Test notes</a></p>
+<p class="tech">Python, GitHub Actions, ArcGIS REST, arcpy.un</p></div>
+<div class="fig"><b>2 → 6 of 6</b><span>checks met on a dirty-area question, without and with the skill (one run each, graded by me)</span><b>46</b><span>reference files</span></div></article>
+<article class="job"><div class="pic"><svg class="plate" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" style="background:#1d7a83" aria-hidden="true"><path d="M56 30h126v58H96l-20 20V88H56z" fill="#fff"/><path d="M74 50h90M74 68h58" stroke="#0a4650" stroke-width="6"/><path d="M118 180 176 140 236 164 290 112M176 140 214 84 290 60" stroke="#ffd95e" stroke-width="6" fill="none"/><g fill="#fff"><circle cx="118" cy="180" r="11"/><circle cx="176" cy="140" r="9"/><circle cx="236" cy="164" r="9"/><circle cx="214" cy="84" r="9"/></g></svg></div><div><h3>Utility Network MCP server</h3>
+<p>An open-source Python package that connects AI assistants to a live Utility Network service. An assistant can run traces, look up assets, inspect associations and summarise dirty areas in plain language.</p><p>It is read-only by default. The two tools that change data need a server setting and a confirmation on every call, so a person always decides.</p><p><a href="https://pypi.org/project/utility-network-mcp/">Package on PyPI</a></p>
+<p class="tech">Python, Model Context Protocol, UtilityNetworkServer REST, OAuth</p></div>
+<div class="fig"><b>9 + 2</b><span>read tools, plus write tools behind confirmation</span></div></article>
+<article class="job"><div class="pic"><svg class="plate" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" style="background:#ead9a0" aria-hidden="true"><path d="M52 60C90 10 150 40 190 24s90 40 80 90-60 50-90 84-90 14-110-24-50-60-18-114z" fill="#7fb78a"/><path d="M52 60C90 10 150 40 190 24c10 40-20 70-34 92-40-10-90-10-122-4-4-18 4-34 18-52z" fill="#b5cf8c"/><path d="M156 116c40-10 80-14 115-6-4 44-60 50-91 88-10 12-30 14-50 12 10-30 20-60 26-94z" fill="#4f9c86"/><path d="M120 214C130 170 150 150 156 116 170 90 180 70 184 50M156 116C120 100 90 90 76 70M150 146c40-10 60-20 90-30" stroke="#0f6f9c" stroke-width="6" fill="none" stroke-linecap="round"/></svg></div><div><h3>Water accounting dashboard</h3>
+<p>My M.Sc. dissertation, with the National Institute of Hydrology. It combines satellite evapotranspiration, rainfall, water yield and crop productivity for 2003 to 2014. ArcPy automates the zonal statistics, reported by village, sub-district and district.</p>
+<p class="tech">ArcPy, MODIS, CHIRPS, ArcGIS Experience Builder, ArcGIS Online</p></div>
+<div class="fig"><b>19,500 km²</b><span>river basin covered, approximately</span></div></article>
+</div></section>
+
+<section class="band shoal" id="trace"><div class="in try"><div>
+<h2>Break a pipe</h2>
+<p>When a pipe breaks, a utility needs to know which valves to close and who loses supply. This is a simplified isolation trace on a made-up network.</p>
+<p id="say" aria-live="polite">Pick a pipe to break it.</p>
+<button id="next">Break another pipe</button>
+<p class="note">Circles are valves, squares are customers. You can also click any pipe.</p></div>
+<svg id="net" viewBox="0 0 640 420" role="img" aria-label="Example water network with one source, eight valves and twelve customers"></svg>
+</div></section>
+
+<section class="band" id="projects"><div class="in">
+<h2>More projects</h2>
+<div class="filters" role="group" aria-label="Filter projects"><button class="f" data-f="all" aria-pressed="true">All 25</button><button class="f" data-f="un" aria-pressed="false"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18 10 8 22 14" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="8" r="4" fill="var(--hot)"/></svg>Utility Network 6</button><button class="f" data-f="web" aria-pressed="false"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23C6 15 4 12 4 9a8 8 0 0 1 16 0c0 3-2 6-8 14z" fill="var(--c-web)"/><circle cx="12" cy="9" r="3" fill="var(--bg)"/></svg>Web GIS 5</button><button class="f" data-f="data" aria-pressed="false"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zM2 11h20M10 4v16" fill="var(--c-data)" stroke="currentColor" stroke-width="2"/></svg>Data and automation 4</button><button class="f" data-f="rs" aria-pressed="false"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21 9 6l5 8 3-4 6 11z" fill="var(--c-rs)"/><path d="M9 6l5 8 3-4 6 11H12z" fill="#0003"/></svg>Analysis and remote sensing 8</button><button class="f" data-f="learn" aria-pressed="false"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M12 5v15" fill="none" stroke="currentColor" stroke-width="3"/></svg>Guides 2</button></div>
+<div id="rows">
+<article class="row" data-k="un"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18 10 8 22 14" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="8" r="4" fill="var(--hot)"/></svg><div><h3>Validate and Update Subnetwork widgets</h3><p>Two Experience Builder widgets that check dirty areas, validate topology and update subnetworks in the browser, without going back to ArcGIS Pro.</p><p class="tech">Experience Builder 1.20, React, TypeScript</p></div><span class="yr">2026</span></article>
+<article class="row" data-k="un"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18 10 8 22 14" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="8" r="4" fill="var(--hot)"/></svg><div><h3>Pipeline test results on the map</h3><p>Field teams upload pressure test and leak survey results. A scheduled job finds each regulator, traces downstream and writes the dates and findings onto the pipes. Failed records stay pending for the next run.</p><p class="tech">C#, .NET 8, SQL, Utility Network trace</p></div><span class="yr">2026</span></article>
+<article class="row" data-k="un"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18 10 8 22 14" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="8" r="4" fill="var(--hot)"/></svg><div><h3>Network model export testing</h3><p>Tested the export of a Utility Network to the Common Information Model for a distribution management system, against 48 mapping rules. Logged defects and recorded what test data was missing.</p><p class="tech">CIM 17, UAT, Utility Network</p></div><span class="yr">2026</span></article>
+<article class="row" data-k="un"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18 10 8 22 14" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="8" r="4" fill="var(--hot)"/></svg><div><h3>Utility Network feasibility check</h3><p>A standalone application that checks Utility Network feasibility through its own REST APIs.</p><p class="tech">REST APIs, ArcGIS Enterprise</p></div><span class="yr">2025–26</span></article>
+<article class="row" data-k="un"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18 10 8 22 14" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="8" r="4" fill="var(--hot)"/></svg><div><h3>Network configuration and tracing</h3><p>Configured and published networks for electric, gas and water: rules, associations, subtypes and domains. Ran upstream, downstream, connected and isolation traces to study outages.</p><p class="tech">ArcGIS Pro, ArcGIS Enterprise, SQL</p></div><span class="yr">2025–26</span></article>
+<article class="row" data-k="un"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18 10 8 22 14" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="8" r="4" fill="var(--hot)"/></svg><div><h3>Outage isolation assistant</h3><p>A design for an AI agent that isolates a fault and reports affected customers. Includes a setup runbook, a presentation and template scripts. Not deployed.</p><p class="tech">ArcPy, Model Context Protocol</p></div><span class="yr">Design, 2026</span></article>
+<article class="row" data-k="web"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23C6 15 4 12 4 9a8 8 0 0 1 16 0c0 3-2 6-8 14z" fill="var(--c-web)"/><circle cx="12" cy="9" r="3" fill="var(--bg)"/></svg><div><h3>Asset portal</h3><p>Links asset records to the matching features on a web map.</p><p class="tech">Arcade, ArcGIS Maps SDK for JavaScript</p></div><span class="yr">2025–26</span></article>
+<article class="row" data-k="web"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23C6 15 4 12 4 9a8 8 0 0 1 16 0c0 3-2 6-8 14z" fill="var(--c-web)"/><circle cx="12" cy="9" r="3" fill="var(--bg)"/></svg><div><h3>CAD drawing viewer</h3><p>Opens engineering drawings in the browser with layer controls, a file browser and pop-ups linked to assets.</p><p class="tech">JavaScript, WebGL, DXF and DWG</p></div><span class="yr">2025–26</span></article>
+<article class="row" data-k="web"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23C6 15 4 12 4 9a8 8 0 0 1 16 0c0 3-2 6-8 14z" fill="var(--c-web)"/><circle cx="12" cy="9" r="3" fill="var(--bg)"/></svg><div><h3>Access control service</h3><p>An API for login, user roles and layer permissions behind a web GIS editor. The first version runs on local files, ahead of portal integration.</p><p class="tech">Node.js, REST</p></div><span class="yr">2026</span></article>
+<article class="row" data-k="web"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23C6 15 4 12 4 9a8 8 0 0 1 16 0c0 3-2 6-8 14z" fill="var(--c-web)"/><circle cx="12" cy="9" r="3" fill="var(--bg)"/></svg><div><h3>Agricultural service explorer</h3><p>Made for the 30 Day Map Challenge. Maps farm service points in India and finds villages outside a chosen distance. <a href="https://github.com/sgdev279/maplab30-streamlit">Code</a></p><p class="tech">Python, Streamlit, Overpass API</p></div><span class="yr">2025</span></article>
+<article class="row" data-k="web"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23C6 15 4 12 4 9a8 8 0 0 1 16 0c0 3-2 6-8 14z" fill="var(--c-web)"/><circle cx="12" cy="9" r="3" fill="var(--bg)"/></svg><div><h3>OSM road metrics for India</h3><p>An Experience Builder web app on India’s roads, using OpenStreetMap. <a href="https://github.com/sgdev279/OSMRoadMetrixIndia">Code</a></p><p class="tech">Experience Builder, OpenStreetMap</p></div><span class="yr">2025</span></article>
+<article class="row" data-k="data"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zM2 11h20M10 4v16" fill="var(--c-data)" stroke="currentColor" stroke-width="2"/></svg><div><h3>Shapefile validation and loading</h3><p>Replaced hand checks of municipal shapefiles with browser checks and geoprocessing services. Reviewers see each error on the map, by ward.</p><p class="tech">Python, ArcPy, geoprocessing services</p></div><span class="yr">2025–26</span></article>
+<article class="row" data-k="data"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zM2 11h20M10 4v16" fill="var(--c-data)" stroke="currentColor" stroke-width="2"/></svg><div><h3>Customer location updates</h3><p>An upload page and scheduled job that check a customer file row by row, update matching network features and email a summary. Built with 18 test files covering bad columns, duplicates and size limits.</p><p class="tech">C#, ASP.NET, ArcGIS REST</p></div><span class="yr">2026</span></article>
+<article class="row" data-k="data"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zM2 11h20M10 4v16" fill="var(--c-data)" stroke="currentColor" stroke-width="2"/></svg><div><h3>Test to production releases</h3><p>Moved GIS systems from test to production: database restores, service publishing, spatial index tuning and web server setup.</p><p class="tech">Enterprise geodatabase, ArcGIS Server, IIS</p></div><span class="yr">2025–26</span></article>
+<article class="row" data-k="data"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zM2 11h20M10 4v16" fill="var(--c-data)" stroke="currentColor" stroke-width="2"/></svg><div><h3>Redline drawing intake</h3><p>A design for reading coordinates and asset IDs from marked-up PDFs and photos in the browser, with a study of doing the same in a geoprocessing tool. Not built yet.</p><p class="tech">pdf.js, Tesseract, ArcPy</p></div><span class="yr">Design, 2026</span></article>
+<article class="row" data-k="rs"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21 9 6l5 8 3-4 6 11z" fill="var(--c-rs)"/><path d="M9 6l5 8 3-4 6 11H12z" fill="#0003"/></svg><div><h3>Flood exposure for an electricity network</h3><p>Ranks assets by distance to the nearest water body, then rolls the risk up to feeders with the customers and load each serves. A feeder takes the level of its most exposed asset.</p><p class="tech">TypeScript, ArcGIS Living Atlas, UTM 43N</p></div><span class="yr">2026</span></article>
+<article class="row" data-k="rs"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21 9 6l5 8 3-4 6 11z" fill="var(--c-rs)"/><path d="M9 6l5 8 3-4 6 11H12z" fill="#0003"/></svg><div><h3>Vegetation near power lines</h3><p>Samples a land cover raster along and beside each line, then scores how much canopy, crop and scrub sits inside the clearance corridor. Part of the team data quality platform.</p><p class="tech">Sentinel-2 land cover, ImageServer</p></div><span class="yr">2026</span></article>
+<article class="row" data-k="rs"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21 9 6l5 8 3-4 6 11z" fill="var(--c-rs)"/><path d="M9 6l5 8 3-4 6 11H12z" fill="#0003"/></svg><div><h3>Farthest customer analysis</h3><p>Finds the farthest connected asset from each station by following regulator and customer relationships, with straight-line distance as the fallback. Part of the same platform.</p><p class="tech">TypeScript, ArcGIS REST</p></div><span class="yr">2026</span></article>
+<article class="row" data-k="rs"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21 9 6l5 8 3-4 6 11z" fill="var(--c-rs)"/><path d="M9 6l5 8 3-4 6 11H12z" fill="#0003"/></svg><div><h3>Built-up area mapping with deep learning</h3><p>Streamlit apps that run a trained U-Net model on land cover rasters and return a built-up map as a GeoTIFF. <a href="https://github.com/Sayanta279/binary_lulc_streamlit_app">Code</a></p><p class="tech">Python, TensorFlow, Rasterio</p></div><span class="yr">2025</span></article>
+<article class="row" data-k="rs"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21 9 6l5 8 3-4 6 11z" fill="var(--c-rs)"/><path d="M9 6l5 8 3-4 6 11H12z" fill="#0003"/></svg><div><h3>Power lines from LiDAR</h3><p>Used deep learning to extract power lines from point clouds for wildfire risk assessment.</p><p class="tech">ArcGIS Pro, LiDAR</p></div><span class="yr">2024</span></article>
+<article class="row" data-k="rs"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21 9 6l5 8 3-4 6 11z" fill="var(--c-rs)"/><path d="M9 6l5 8 3-4 6 11H12z" fill="#0003"/></svg><div><h3>Flood and landslide risk, Idukki</h3><p>Mapped combined hazard zones in Kerala by weighting hazard factors with the Analytic Hierarchy Process.</p><p class="tech">Python, QGIS, ArcGIS Pro, AHP</p></div><span class="yr">2024</span></article>
+<article class="row" data-k="rs"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21 9 6l5 8 3-4 6 11z" fill="var(--c-rs)"/><path d="M9 6l5 8 3-4 6 11H12z" fill="#0003"/></svg><div><h3>Air monitoring sites, Dhanbad</h3><p>Scored locations for air quality stations on land use, proximity and environmental limits.</p><p class="tech">QGIS, ArcGIS, OpenStreetMap, R</p></div><span class="yr">2023</span></article>
+<article class="row" data-k="rs"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21 9 6l5 8 3-4 6 11z" fill="var(--c-rs)"/><path d="M9 6l5 8 3-4 6 11H12z" fill="#0003"/></svg><div><h3>Urban heat islands</h3><p>Compared land surface temperature over time across several large cities.</p><p class="tech">Python, ArcGIS, QGIS</p></div><span class="yr">2023</span></article>
+<article class="row" data-k="learn"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M12 5v15" fill="none" stroke="currentColor" stroke-width="3"/></svg><div><h3>Utility Network field guide</h3><p>A reference page on Utility Network concepts.</p><p class="tech">Utility Network</p></div><span class="yr">2026</span></article>
+<article class="row" data-k="learn"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M12 5v15" fill="none" stroke="currentColor" stroke-width="3"/></svg><div><h3>Flood risk learning lab</h3><p>Course notes, a handbook and a code walkthrough that teach how the flood exposure tool works.</p><p class="tech">Spatial analysis, TypeScript</p></div><span class="yr">2026</span></article>
+</div></div></section>
+
+<section class="band sand" id="experience"><div class="in">
+<h2>Experience</h2>
+<div class="scale" aria-hidden="true"><div></div><p><span>2024</span><span>2025</span><span>2026</span></p></div>
+<article class="role"><div class="tl" aria-hidden="true"><i style="left:52.8%;width:46.4%"></i></div><div><h3>Engineer, GIS and Esri applications</h3><p>Esri India, Navi Mumbai and Bengaluru<br><span class="tech">July 2025 to now</span></p></div><ul><li>Build web GIS applications, custom widgets and tools for electric, gas, water and municipal work.</li><li>Configure Utility Networks, and turn recurring topology and association errors into data quality rules.</li><li>Automate data checks and updates with Python, ArcPy, SQL and scheduled jobs.</li><li>Move systems from test to production, and find the cause when services fail or slow down.</li><li>Write test cases, manuals and configuration guides for more than 10 partner and stakeholder teams, and run demos.</li></ul><div class="works"><div class="wg"><article class="work"><div class="pic"><svg class="plate" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" style="background:#f3efe2" aria-hidden="true"><path d="M-5 160H305" stroke="#0a4650" stroke-width="8"/><path d="M40 160C80 160 70 100 110 100H170C210 100 200 160 240 160M90 160C130 160 110 46 160 46H305" stroke="#1d7a83" stroke-width="6" fill="none"/><g fill="#0a4650"><circle cx="40" cy="160" r="10"/><circle cx="90" cy="160" r="10"/></g><g fill="#1d7a83"><circle cx="140" cy="100" r="9"/><circle cx="190" cy="46" r="9"/><circle cx="250" cy="46" r="9"/></g><circle cx="240" cy="160" r="14" fill="#c40f6d"/></svg></div><h4>Utility Network web editor</h4><p>A browser editor for electric, gas and water networks. Editors draw, split, merge and connect assets in their own branch version. Approvers review the change list, then post it or send it back with notes.</p><p>The editor shows connection rules while you draw and explains validation errors in plain language. It also handles terminals, associations, attachments, network diagrams and survey imports from CSV.</p>
+<p class="tech">React, TypeScript, ArcGIS Maps SDK for JavaScript 5, Calcite, branch versioning</p><div class="nums"><div><b>5,000</b><span>survey rows per CSV import</span></div><div><b>4</b><span>export formats: Excel, CSV, shapefile and DXF</span></div></div></article><article class="work"><div class="pic"><svg class="plate" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" style="background:#8fc1a9" aria-hidden="true"><path d="M-5 60 80 70 150 130 305 120M150 130 140 225" stroke="#0a4650" stroke-width="7" fill="none"/><path d="M-5 60 80 70 150 130 190 84 305 76M150 130 140 225" stroke="#fff" stroke-width="4" stroke-dasharray="10 8" fill="none"/><circle cx="222" cy="102" r="46" fill="none" stroke="#c40f6d" stroke-width="6"/><circle cx="80" cy="70" r="9" class="n"/><circle cx="150" cy="130" r="9" class="n"/></svg></div><h4>Utility data quality platform</h4><p>A team proof of concept that compares the GIS with SCADA, SAP and outage records, then lists every mismatch. Attribute and position errors can be corrected on the map. Switching events run a network trace to find affected customers and never edit the GIS.</p><p>Each session edits its own branch version, and topology is validated after a change. The external feeds in the proof of concept are sample data.</p>
+<p class="tech">React, TypeScript, ArcGIS Maps SDK for JavaScript, Utility Network REST</p><div class="nums"><div><b>3</b><span>systems compared with the GIS</span></div></div></article><article class="work"><div class="pic"><svg class="plate" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" style="background:#c9774f" aria-hidden="true"><g transform="rotate(-7 150 120)"><path d="M78 22h150v210H78z" fill="#5b2c1833" transform="translate(9 9)"/><path d="M78 22h150v210H78z" fill="#fff"/><path d="M96 48h80M130 88h76M130 122h60M130 156h76" stroke="#13242e" stroke-width="6"/><g fill="none" stroke="#13242e" stroke-width="4"><path d="M98 78h18v18H98zM98 112h18v18H98z"/><path d="m100 88 6 6 11-15" /></g><path d="M92 140h122v32H92z" fill="#c40f6d22" stroke="#c40f6d" stroke-width="4"/><path d="M99 148h16v16H99z" fill="#c40f6d"/></g></svg></div><h4>Reading scanned equipment forms</h4><p>Turns scanned field forms into structured data. Each page is aligned to a template, checkboxes are read by how dark they are, and handwriting goes through OCR. Anything doubtful is flagged for a person, because a silent mistake costs more than a slow review.</p><p>Handwriting on faint, low-resolution real scans is still the weak point and depends on that review.</p>
+<p class="tech">Python, OpenCV, ONNX Runtime, REST API</p><div class="nums"><div><b>1.3%</b><span>of values wrong without a flag, on 50 synthetic forms</span></div><div><b>71%</b><span>of handwritten fields read exactly right on the same forms</span></div></div></article></div></div></article>
+<article class="role"><div class="tl" aria-hidden="true"><i style="left:33.3%;width:19.5%"></i></div><div><h3>GIS software development trainee</h3><p>Esri India, Navi Mumbai<br><span class="tech">January to July 2025</span></p></div><ul><li>Built and tested web GIS components with the ArcGIS Maps SDK for JavaScript and Experience Builder.</li><li>Added sign-in, session handling and REST API connections.</li><li>Trained in the Utility Network data model, ArcGIS Enterprise and enterprise geodatabases.</li></ul></article>
+<article class="role"><div class="tl" aria-hidden="true"><i style="left:13.9%;width:8.3%"></i></div><div><h3>GIS analyst, summer intern</h3><p>Cybertech Systems and Software, Thane<br><span class="tech">June to August 2024</span></p></div><ul><li>Created, edited and validated spatial data in ArcGIS Pro, ArcMap, ArcGIS Online and ArcGIS Enterprise.</li></ul></article>
+</div></section>
+
+<section class="band" id="certs"><div class="in">
+<h2>Certifications</h2>
+<div class="three"><div><h3>Esri</h3><ul><li>ArcGIS Utility Network Basics</li><li>Getting Started with ArcGIS Maps SDK for JavaScript</li><li>Going Places with Spatial Analysis</li><li>ArcGIS Notebooks Basics</li><li>Python for Everyone</li><li>Introduction to ArcGIS Pro SDK for .NET</li><li>Fundamentals of .NET Programming</li><li>Basics of JavaScript Web Apps</li></ul></div><div><h3>Data, remote sensing and mapping</h3><ul><li>Data Engineering Professional Certificate, Snowflake, 2026</li><li>ArcPy for Python Developers, Udemy, 2026</li><li>FME Desktop: Data Translation for AEC, 2026</li><li>Basics of Remote Sensing, GIS and GNSS, IIRS (ISRO)</li><li>Leveraging OpenStreetMap Data, IIARI</li></ul></div><div><h3>Delivery and AI</h3><ul><li>Agile Project Management Professional Certificate, Atlassian, 2026</li><li>DevOps Foundations</li><li>DevOps Foundations: CI/CD</li><li>Claude Code in Action, Anthropic</li><li>Claude Code 101, Anthropic</li><li>Introduction to Agent Skills, Anthropic</li><li>Introduction to Claude Cowork, Anthropic</li><li>Claude 101, Anthropic</li></ul></div></div></div></section>
+
+<section class="band low" id="about"><div class="in">
+<h2>Skills</h2>
+<div class="three"><div><h3>GIS</h3><ul><li>ArcGIS Utility Network, Pro, Enterprise and Online</li><li>Experience Builder, Dashboards, Arcade</li><li>QGIS, Google Earth Engine, ERDAS IMAGINE, OpenStreetMap</li></ul></div><div><h3>Code</h3><ul><li>Python, ArcPy, ArcGIS API for Python</li><li>JavaScript, TypeScript, React</li><li>C#, .NET, REST APIs</li></ul></div><div><h3>Data</h3><ul><li>SQL, PostgreSQL and PostGIS, enterprise geodatabases</li><li>Branch versioning, migration, automated quality checks</li><li>Remote sensing, LiDAR, suitability modelling</li></ul></div></div>
+<h2 class="gap">Education and awards</h2>
+<div class="three"><div><h3>Education</h3><ul><li>M.Sc. Geoinformatics, Symbiosis Institute of Geoinformatics, Pune, 2025</li><li>B.A. (Honours) Geography, St. Xavier’s College, Burdwan, 2023</li></ul></div><div><h3>Awards</h3><ul><li>First prize, AABTonics GIS Startup Idea Competition 2024 (team of 3)</li><li>Second, Amity Mapathon 2024 (team of 4)</li><li>Winner, IIT Bombay Mapathon 2023 (team of 4)</li></ul></div><div><h3>Languages</h3><ul><li>English</li><li>Hindi</li><li>Bengali</li></ul></div></div>
+</div></section>
+</main>
+
+<div class="neat" aria-hidden="true"></div>
+<footer id="contact" class="band deep" style="padding-top:clamp(40px,6vw,84px)"><div class="in"><h2>Get in touch</h2>
+<div class="contact"><div><h3>Email</h3><p><a href="mailto:sg.dev279@gmail.com">sg.dev279@gmail.com</a></p><button data-copy="sg.dev279@gmail.com">Copy email</button></div>
+<div><h3>Online</h3><p><a href="https://www.linkedin.com/in/sayanta-ghosh-2a01381bb">LinkedIn</a><br><a href="https://github.com/sgdev279">GitHub</a></p></div></div>
+<p class="tech">ArcGIS is a trademark of Esri.</p></div></footer>
+
+<script>
+{
+// One made-up landscape drawn as four stacked layers. u and v run 0 to 100 across it.
+const svg=document.getElementById('layers'),base=[30,158,290,440],out=[...document.querySelectorAll('.keys span')];
+const iso=(u,v,l,z=0)=>[(260+(u-v)*2.5).toFixed(1),(base[l]+(u+v)*.8-z).toFixed(1)];
+const poly=(pts,l,at)=>`<path d="M${pts.map(p=>iso(p[0],p[1],l,p[2]||0)).join('L')}Z" ${at}/>`;
+const line=(pts,l,at)=>`<path d="M${pts.map(p=>iso(p[0],p[1],l)).join('L')}" fill="none" ${at}/>`;
+const all=[[0,0],[100,0],[100,100],[0,100]];
+const hill=(u,v,a,b,r,h)=>h*Math.exp(-((u-a)**2+(v-b)**2)/(r*r));
+const river=u=>62+14*Math.sin(u/17);
+const high=(u,v)=>{const h=.3+hill(u,v,22,20,24,.62)+hill(u,v,62,14,20,.42)+hill(u,v,88,30,18,.3)+hill(u,v,12,96,22,.3)+.035*Math.sin(u/5)*Math.cos(v/6)-.3*Math.exp(-((v-river(u))**2)/130);return Math.max(.1,h)};
+const wet=h=>h<=.1001,tint=[[118,176,132],[163,200,134],[219,215,146],[234,196,122],[212,150,96],[176,112,80],[246,240,232]];
+const Z=78,n=46,c=100/n;let g='';
+for(let j=0;j<n;j++)for(let i=0;i<n;i++){
+  const u=i*c,v=j*c,q=[[u,v],[u+c,v],[u+c,v+c],[u,v+c]].map(([a,b])=>[a,b,high(a,b)*Z]);
+  const m=high(u+c/2,v+c/2),lit=wet(m)?1:Math.min(1.16,Math.max(.62,1+(q[1][2]-q[0][2]+(q[3][2]-q[0][2])*.4)*.085));
+  const k=wet(m)?[74,160,190]:tint[Math.min(6,Math.floor((m-.1)/.135))],f=`rgb(${k.map(x=>Math.min(255,x*lit)|0)})`;
+  g+=poly(q,3,`fill="${f}" stroke="${f}" stroke-width=".7"`)}
+const edge=(fn,f)=>{const top=[];for(let i=0;i<=n;i++){const[a,b]=fn(i*c);top.push([a,b,high(a,b)*Z])}const[e,s]=[fn(100),fn(0)];return poly([...top,[...e,-14],[...s,-14]],3,`fill="${f}"`)};
+g+=edge(t=>[t,100],'#7a4b34')+edge(t=>[100,t],'#5d3727');
+// Parcels
+const X=[0,17,38,55,79,100],Y=[0,24,45,70,100],bad=[6,13];
+const jit=(i,j)=>[X[i]+(i%5&&j%4?((i*7+j*5)%7-3):0),Y[j]+(j%4&&i%5?((i*5+j*3)%7-3):0)];
+let p=poly(all,2,'fill="#f4e2a4"');const fills=['#f4e2a4','#ecd283','#f9efcb','#e6c76f'];
+for(let j=0;j<4;j++)for(let i=0;i<5;i++)p+=poly([jit(i,j),jit(i+1,j),jit(i+1,j+1),jit(i,j+1)],2,`fill="${bad.includes(j*5+i)?'#ff7dbd':fills[(i*3+j)%4]}" stroke="#0a4650" stroke-width="1.6"`);
+// Network
+const net=[[[0,34],[24,34],[24,78],[60,78],[60,34],[24,34]],[[60,34],[100,34]],[[60,78],[100,78]],[[24,34],[24,0]],[[60,78],[60,100]],[[24,78],[0,78]]];
+const taps=[[24,14],[40,34],[80,34],[42,78],[80,78],[60,56],[24,56],[10,78]];
+let w=poly(all,1,'fill="#2a7f88" fill-opacity=".72" stroke="#bfe0e0" stroke-width="1.5"');
+for(const a of net)w+=line(a,1,'stroke="#ffe08a" stroke-width="5" stroke-linejoin="round"');
+for(const a of net)w+=line(a,1,'class="flow" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 22" stroke-linecap="round"');
+for(const[a,b]of[[24,34],[24,78],[60,34],[60,78]]){const[x,y]=iso(a,b,1);w+=`<ellipse cx="${x}" cy="${y}" rx="10" ry="7" fill="#0a4650" stroke="#ffe08a" stroke-width="3"/>`}
+for(const[a,b]of taps)w+=poly([[a-2.4,b-2.4],[a+2.4,b-2.4],[a+2.4,b+2.4],[a-2.4,b+2.4]],1,'fill="#fff"');
+// Web map tiles and pins
+let t='';for(let j=0;j<4;j++)for(let i=0;i<4;i++)t+=poly([[i*25+.7,j*25+.7],[i*25+24.3,j*25+.7],[i*25+24.3,j*25+24.3],[i*25+.7,j*25+24.3]],0,`fill="#fff" fill-opacity="${(i+j)%2?.2:.32}"`);
+for(const[a,b]of[[20,70],[48,22],[84,60]]){const[x,y]=iso(a,b,0);t+=`<ellipse cx="${x}" cy="${y}" rx="9" ry="4" fill="#06303766"/><g class="pin" style="animation-delay:${-a/40}s"><path d="M${x} ${y}c-10-15-14-21-14-28a14 14 0 0 1 28 0c0 7-4 13-14 28z" fill="#fff"/><circle cx="${x}" cy="${y-28}" r="5.5" fill="#0a4650"/></g>`}
+const posts=[[0,100],[100,0]].map(([a,b])=>`<path d="M${iso(a,b,0)}L${iso(a,b,3)}" stroke="#ffffff70" stroke-width="1.3" stroke-dasharray="3 6"/>`).join('');
+document.getElementById('ground').innerHTML=posts+g;
+const lay=(s,d)=>`<g class="lay" style="--from:${d}px">${s}</g>`;
+svg.innerHTML=lay(p,130)+lay(w,262)+lay(t,390)+'<g id="probe"></g>';
+const probe=document.getElementById('probe');let at=[72,42];
+const seg=([x,y],[a,b],[d,e])=>{const l=(d-a)**2+(e-b)**2,s=Math.max(0,Math.min(1,((x-a)*(d-a)+(y-b)*(e-b))/l));return Math.hypot(x-a-s*(d-a),y-b-s*(e-b))};
+const inside=([x,y],q)=>q.every((a,i)=>{const b=q[(i+1)%q.length];return(b[0]-a[0])*(y-a[1])-(b[1]-a[1])*(x-a[0])>=-1e-9});
+function identify(){
+  const[u,v]=at,h=high(u,v),P=[0,1,2,3].map(l=>iso(u,v,l,l===3?h*Z:0));
+  probe.innerHTML=`<path d="M${P[0]}L${P[3]}" stroke="#c40f6d" stroke-width="3"/>`+P.map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="9" ry="6" fill="#fff" stroke="#c40f6d" stroke-width="4"/>`).join('');
+  const d=Math.min(...net.flatMap(a=>a.slice(1).map((b,i)=>seg(at,a[i],b))))*20;
+  let k=0;for(let j=0;j<4;j++)for(let i=0;i<5;i++)if(inside(at,[jit(i,j),jit(i+1,j),jit(i+1,j+1),jit(i,j+1)]))k=j*5+i;
+  const s=Math.atan(Math.hypot(high(u+1,v)-high(u-1,v),high(u,v+1)-high(u,v-1))*400/40)*57.3;
+  [`Tile ${Math.min(3,u/25|0)}, ${Math.min(3,v/25|0)}`,d<20?'On a pipe':`Nearest pipe ${Math.round(d/10)*10} m`,`Parcel ${k+1}, ${bad.includes(k)?'fails a check':'passes checks'}`,wet(h)?'River':`${Math.round(h*400)} m high, ${Math.round(s)}° slope`].forEach((x,i)=>out[i].textContent=x)}
+let goal=at,run=0;
+const step=()=>{const d=goal.map((g,i)=>g-at[i]);if(Math.hypot(...d)<.15){at=goal;run=0}else{at=at.map((a,i)=>a+d[i]*.16);run=requestAnimationFrame(step)}identify()};
+const aim=g=>{goal=g;if(document.documentElement.dataset.motion!=='on'){at=g;identify()}else if(!run)run=requestAnimationFrame(step)};
+const move=e=>{const r=svg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*520-260,y=(e.clientY-r.top)/r.height*625;
+  for(let l=0;l<4;l++){const a=x/2.5,b=(y-base[l]+(l===3?26:0))/.8,u=(a+b)/2,v=(b-a)/2;if(u>=0&&u<=100&&v>=0&&v<=100){aim([u,v]);return}}};
+svg.addEventListener('pointermove',move);svg.addEventListener('pointerdown',move);
+svg.addEventListener('keydown',e=>{const d={ArrowLeft:[-4,0],ArrowRight:[4,0],ArrowUp:[0,-4],ArrowDown:[0,4]}[e.key];if(!d)return;e.preventDefault();aim(goal.map((x,i)=>Math.max(0,Math.min(100,x+d[i]))))});
+identify();
+document.querySelectorAll('.keys a').forEach(a=>a.addEventListener('click',()=>document.querySelector(`.f[data-f=${a.dataset.go}]`).click()));
+}
+{
+const N={S:[40,210,'s'],V1:[85,210,'v'],A:[130,210,'j'],V2:[180,140,'v'],V3:[180,280,'v'],B:[240,100,'j'],C:[240,320,'j'],V4:[320,100,'v'],V5:[320,320,'v'],D:[400,100,'j'],E:[400,320,'j'],V6:[400,210,'v'],V7:[470,100,'v'],V8:[470,320,'v'],F:[540,100,'j'],G:[540,320,'j'],
+b1:[215,35,'m'],b2:[270,35,'m'],c1:[215,385,'m'],c2:[270,385,'m'],d1:[375,35,'m'],d2:[430,35,'m'],e1:[375,385,'m'],e2:[430,385,'m'],f1:[605,60,'m'],f2:[605,140,'m'],g1:[605,280,'m'],g2:[605,360,'m']};
+const E='S-V1 V1-A A-V2 A-V3 V2-B V3-C B-V4 C-V5 V4-D V5-E D-V6 V6-E D-V7 E-V8 V7-F V8-G B-b1 B-b2 C-c1 C-c2 D-d1 D-d2 E-e1 E-e2 F-f1 F-f2 G-g1 G-g2'.split(' ').map(e=>e.split('-'));
+const net=document.getElementById('net'),say=document.getElementById('say');
+// Walk outwards from start nodes; nodes in "stop" are reached but not passed.
+const walk=(start,stop,skip=new Set())=>{const seen=new Set(start),q=[...start],used=new Set();
+  while(q.length){const n=q.pop();if(stop(n))continue;E.forEach(([a,b],i)=>{if(skip.has(i)||(a!==n&&b!==n))return;used.add(i);const o=a===n?b:a;if(!seen.has(o)){seen.add(o);q.push(o)}})}
+  return{seen,used}};
+function trace(i){
+  const sec=walk(E[i],n=>N[n][2]==='v');sec.used.add(i);
+  const shut=[...sec.seen].filter(n=>N[n][2]==='v');
+  const live=sec.seen.has('S')?{seen:new Set(),used:new Set()}:walk(['S'],n=>shut.includes(n),sec.used);
+  const out=Object.keys(N).filter(n=>N[n][2]==='m'&&!live.seen.has(n));
+  return{sec,shut,live,out}}
+let cur=8;
+function draw(){
+  const t=trace(cur),ln=(e,c,x='')=>`<line x1="${N[e[0]][0]}" y1="${N[e[0]][1]}" x2="${N[e[1]][0]}" y2="${N[e[1]][1]}" class="${c}" ${x}/>`,near=[...t.live.seen];
+  const[a,b]=E[cur].map(k=>N[k]),mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;
+  net.innerHTML=E.map((e,i)=>ln(e,'pipe '+(t.sec.used.has(i)?'sec':t.live.used.has(i)?'':'off'),t.sec.used.has(i)?'pathLength="1"':'')).join('')
+  +E.filter((e,i)=>t.live.used.has(i)&&!t.sec.used.has(i)).map(([a,b])=>ln(near.indexOf(a)<near.indexOf(b)?[a,b]:[b,a],'flow','stroke="var(--shoal)" stroke-width="3" stroke-dasharray="6 22" stroke-linecap="round"')).join('')
+  +Object.entries(N).map(([k,[x,y,c]])=>c==='v'?`<circle cx="${x}" cy="${y}" r="12" class="node ${t.shut.includes(k)?'shut':''}"/>`:c==='m'?`<rect x="${x-10}" y="${y-10}" width="20" height="20" class="home ${t.out.includes(k)?'off':''}"/>`:c==='s'?`<circle cx="${x}" cy="${y}" r="22" class="home"/><text x="${x-22}" y="${y+50}" font-size="22" font-weight="600" fill="currentColor">Source</text>`:'').join('')
+  +`<path d="M${mx-13} ${my-13}l26 26m0-26l-26 26" stroke="currentColor" stroke-width="6"/>`
+  +E.map((e,i)=>ln(e,'hit',`data-i="${i}"`)).join('');
+  const v=t.shut.length,c=t.out.length;
+  say.textContent=`Close ${v} valve${v===1?'':'s'}. ${c} of 12 customers lose supply.`}
+net.addEventListener('click',e=>{const i=e.target.dataset.i;if(i!==undefined){cur=+i;draw()}});
+document.getElementById('next').addEventListener('click',()=>{cur=(cur+5)%E.length;draw()});
+draw();
+}
+{
+const fs=[...document.querySelectorAll('.f')],rs=[...document.querySelectorAll('.row')];
+rs.forEach((r,i)=>r.style.viewTransitionName='row'+i);
+fs.forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.f,show=()=>{
+  fs.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  rs.forEach(r=>r.hidden=k!=='all'&&r.dataset.k!==k)};
+  if(document.startViewTransition&&document.documentElement.dataset.motion==='on')document.startViewTransition(show);else show()}));
+}
+{
+// Cursor: a selection box that trails the pointer and snaps to whatever can be clicked
+const fine=matchMedia('(hover:hover) and (pointer:fine)'),cur=document.getElementById('cur');
+let mx=0,my=0,box=null,on=0,raf=0;
+const tick=()=>{raf=0;const t=document.elementFromPoint(mx,my)?.closest('a,button'),r=t?.getBoundingClientRect(),p=6;
+  const to=r?[r.left-p,r.top-p,r.width+2*p,r.height+2*p]:[mx-17,my-17,34,34];
+  box=box?box.map((b,i)=>b+(to[i]-b)*.24):to;
+  cur.style.transform=`translate(${box[0]}px,${box[1]}px)`;cur.style.width=box[2]+'px';cur.style.height=box[3]+'px';
+  if(on&&box.some((b,i)=>Math.abs(b-to[i])>.3))raf=requestAnimationFrame(tick)};
+const wake=()=>{if(on&&!raf)raf=requestAnimationFrame(tick)};
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||!fine.matches||document.documentElement.dataset.motion!=='on')return;mx=e.clientX;my=e.clientY;if(!on){on=1;box=null;cur.style.opacity=1}wake()});
+addEventListener('scroll',wake,{passive:true});
+document.documentElement.addEventListener('pointerleave',()=>{on=0;cur.style.opacity=0});
+// Motion follows the visitor's system setting until they choose for themselves
+const mb=document.getElementById('motion'),label=()=>mb.textContent=document.documentElement.dataset.motion==='on'?'Turn motion off':'Turn motion on';label();
+mb.addEventListener('click',()=>{const v=document.documentElement.dataset.motion==='on'?'off':'on';document.documentElement.dataset.motion=v;label();if(v==='off'){on=0;cur.style.opacity=0}try{localStorage.setItem('motion',v)}catch{}});
+// Mark the section in view
+const links=[...document.querySelectorAll('.top nav a')];
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.hash==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-45% 0px -50%'});
+document.querySelectorAll('header,section[id],footer').forEach(s=>seen.observe(s));
+document.querySelectorAll('[data-copy]').forEach(b=>{const was=b.textContent;b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch{b.textContent='Select the text to copy'}setTimeout(()=>b.textContent=was,1800)})});
+}
+</script></body></html>
